@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="cats.css">
+    <title>Webprog 1 Beadandó</title>
+</head>
+<body>
+    <header id="top-header">
+        <div id="top-header-left"></div>
+        <div id="top-header-center">Faludi Anita</div>
+        <div id="top-header-right">IQPJNM</div>
+    </header>
+    <header id="hero-header">
+        <h1>Webprog 1 Beadandó</h1>
+        <cite>"Az élet túl rövid ahhoz, hogy ne szeresd azt, amit csinálsz."</cite>
+        <p>(Ray Kroc)</p>
+    </header>
+    <nav>
+        <a href="index.html">Rólam</a>
+        <a href="css.html">CSS</a>
+        <a href="todo.html">TODO</a>
+        <a href="cats.html" class="active">Macskák</a>
+    </nav>
+    <main>
+    <form onsubmit="getCats(); return false">
+      <div id="form">
+        <div>
+          <label>Név:</label>
+          <input type="text" id="name" name="name">
+        </div>
+        <div>
+          <label>Származás:</label>
+          <input type="text" id="origin" name="origin">
+        </div>
+        <button type="submit">Szűrés</button>
+      </div>
+    </form>
+
+    <table>
+      <thead>
+        <th class="no-mobil">Sorszám</th>
+        <th>Név</th>
+        <th>Származás</th>
+        <th colspan="2">Hossz</th>
+      </thead>
+      <tbody id="cats-table-body">
+      
+      </tbody>
+    </table>
+   </main>   
+    <footer id="bottom-footer">
+        © 2025 by FA
+    </footer>
+	<script src="cats.js"></script>
+	</body>
+</html>

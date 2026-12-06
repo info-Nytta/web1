@@ -1,0 +1,67 @@
+/* általános */
+main {
+    display: flex;
+	flex-direction: column;
+    height: 100vh;
+    justify-content: center;
+}
+.message {
+    display:none;
+}
+.full-container {
+	display: flex;
+	height: 100%;
+}
+
+/* transzformációk beállítása */
+#form {
+    background-color: khaki;
+    color: black;
+    padding: 20px;
+	flex: 1;
+    padding: 50px;
+}
+#form div {
+    display: flex;
+    margin: 10px auto;
+    gap: 5px;
+}
+label {
+    display: block;
+    flex: 2;
+    text-align: right;
+}
+input {
+    flex: 3;
+}
+
+/* transzformációk */
+#box-container {
+	flex: 3;
+	height: 100%;
+	align-content: center;
+    background: khaki;
+    background: linear-gradient(khaki 0%, khaki 30%, darkkhaki 70%, yellowgreen 100%);}
+#box {
+    width: 100px;
+    height: 100px;
+    background-color: darkgreen;
+	margin: auto;
+    transition-property: all;
+    transition-duration: 200ms;
+    transition-timing-function: linear;
+}
+
+/* mobil/tablet */
+@media screen and (max-width: 768px) {
+    .full-container {
+        display: none;
+    }
+    main {
+        height: 50vh;
+    }
+    .message {
+        display: block;
+        text-align: center;
+    }
+}

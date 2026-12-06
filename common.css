@@ -1,0 +1,136 @@
+/* Általános */
+
+* {
+    box-sizing: border-box;
+}
+body {
+    --line: 3px darkkhaki ridge;
+    margin:0;
+    background-color: khaki;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#top-header
+{
+    background-color: black;
+    color: khaki;
+    padding: 5px 20px;
+}
+main {
+    line-height: 1.5em;
+    border-top: var(--line);
+    border-bottom: var(--line);
+}
+
+/* fejlécek */
+
+#top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#top-header div {
+    width: 33.33%;
+}
+#top-header-left {
+    text-align: left;
+}
+#top-header-center {
+    text-align: center;
+}
+#top-header-right {
+    text-align: right;
+}
+#hero-header {
+    background-image: url("img/header.jpg");
+    background-size: cover;
+    height: 250px;
+    align-content: end;
+    padding: 0 20px 20px 20px;
+    border-top: var(--line);
+    border-bottom: var(--line);
+}
+cite {
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* menü */
+
+nav {
+    background-color: black;
+    text-align: center;
+    padding: 0 20px;
+    display:flex;
+}
+nav a {
+    text-decoration: none;
+    color: lightyellow;
+    border-right: 1px khaki solid;
+    padding: 10px 10px;
+    margin:0;
+    display: block;
+    font-weight: bold;
+}
+nav a:first-child {
+    border-left: 1px khaki solid;
+}
+nav a:hover {
+    background-color: darkgreen;
+    color: khaki;
+    transition-property: all;
+    transition-duration: 300ms;
+    transition-timing-function: linear;
+}
+nav a.active {
+    background-color: darkkhaki;
+    color: black;
+}
+
+
+/* űrlap elemek */
+input {
+    padding: 5px;
+    border-radius: 3px;
+    border: 3px white ridge;
+}
+input:focus {
+    outline: none; 
+	border:3px yellowgreen ridge ;
+}
+button {
+    width: 100%;
+    padding: 5px 10px;
+    background-color: yellowgreen;
+    border: white 3px ridge;
+    margin-top: 10px;
+    border-radius: 3px;
+    transition-property: all;
+    transition-duration: 300ms;
+    transition-timing-function: linear;
+}
+button:hover {
+    color:white;
+    cursor: pointer;
+}
+
+/* lábléc */
+
+footer {
+    color: black;
+    text-align: center;
+    padding: 50px 0 20px 0;
+}
+
+/* tablet/képernyő */
+
+@media screen and (min-width: 768px) {
+    #top-header {
+        padding: 5px 50px;
+    }
+    #hero-header {
+        padding: 0 50px 20px 50px;
+    }
+    nav {
+        padding: 0 50px;
+    }
+}

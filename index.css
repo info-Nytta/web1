@@ -1,0 +1,55 @@
+/* fényképes blokkok */
+
+.block {
+    padding: 60px 20px;
+}
+.block img {
+    width: 100%;
+    border: 1px black solid;
+    border-radius: 5px;
+}
+.block:nth-child(odd){
+    flex-direction: row;
+}
+.block:nth-child(even){
+    flex-direction: row-reverse;
+    background-color:darkgreen;
+    color:lightyellow;
+    border-top: var(--line);
+    border-bottom: var(--line);
+}
+
+/* forrás megjelölés */
+
+#source {
+    font-size: 0.8rem;
+    font-style: italic;
+    padding: 20px;
+    border-top: var(--line);
+    background-color: DarkKhaki;
+    text-align: center;
+}
+
+/* tablet/képernyő */
+
+@media screen and (min-width:768px) {
+    .block {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        padding: 50px;
+    }
+    .block img {
+        width:300px;
+    }
+    #source {
+        padding: 20px 50px;
+         text-align: right;
+    }
+}
+
+@media screen and (min-width: 1200px){
+    .block img {
+        width:400px;
+    }
+}

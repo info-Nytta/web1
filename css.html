@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="css.css">
+    <title>Webprog 1 Beadandó</title>
+</head>
+<body>
+    <header id="top-header">
+        <div id="top-header-left"></div>
+        <div id="top-header-center">Faludi Anita</div>
+        <div id="top-header-right">IQPJNM</div>
+    </header>
+    <header id="hero-header">
+        <h1>Webprog 1 Beadandó</h1>
+        <cite>"Az élet túl rövid ahhoz, hogy ne szeresd azt, amit csinálsz."</cite>
+        <p>(Ray Kroc)</p>
+    </header>
+    <nav>
+        <a href="index.html">Rólam</a>
+        <a href="css.html" class="active">CSS</a>
+        <a href="todo.html">TODO</a>
+        <a href="cats.html">Macskák</a>
+    </nav>
+    <main>
+        <div class="message">Ezen a kijelzőméreten ez a funkció nem támogatott”</div>
+        <div class="full-container">
+            <div id="form">
+                <div>
+                    <label for="translateX">V. eltolás:</label>
+                    <input type="number" id="translateX" name="translateX" oninput="transformChanged()">
+                </div>
+                <div>
+                    <label for="translateY">F. eltolás:</label>
+                    <input type="number" id="translateY" name="translateY" oninput="transformChanged()">
+                </div>
+                <div>
+                    <label for="rotate">Forgatás:</label>
+                    <input type="number" id="rotate" name="rotate" oninput="transformChanged()">
+                </div>
+                <div>
+                    <label for="scale">Méretezés:</label>
+                    <input type="number" min="1" id="scale" name="scale" oninput="transformChanged()">
+                </div>
+                <div>
+                    <label for="skewX">Ferdítés:</label>
+                    <input type="number" id="skewX" name="skewX" oninput="transformChanged()">
+                </div>
+                <button onclick="reset()">Transzformációk törlése</button>
+            </div>
+            <div id="box-container">
+                <div id="box"></div>
+            </div>
+	    </div>
+    </main>   
+    <script src="css.js" async></script>
+    <footer id="bottom-footer">
+        © 2025 by FA
+    </footer>
+</body>
+</html>

@@ -1,0 +1,61 @@
+form {
+    background-color: darkkhaki;
+}
+#form{
+    width: 90%;
+    max-width: 800px;
+    margin: auto;
+    padding: 10px 0;
+}
+#form div {
+    padding: 5px 0;
+}
+label {
+    display: inline-block;
+}
+
+#form button {
+    padding: 10px;
+    width:100px;
+    margin: 10px 0;
+}
+
+table {
+    margin:20px auto;
+    padding: 20px 0;
+    width: 90%;
+    max-width: 800px;
+    border-collapse: collapse;
+}
+tr {border-bottom: 1px solid;}
+tbody tr:hover {background-color: darkkhaki}
+th,td {
+    text-align: left;
+    padding: 10px 5px;
+}
+
+.delete-btn {
+    width: 30px;
+}
+.delete-btn:hover {
+    filter: drop-shadow(0 0 5px black);
+    cursor: pointer;
+}
+
+@media screen and (max-width: 460px) {
+    .no-mobil {display:none}
+    table {font-size: 0.8em;}
+}
+
+@media screen and (max-width: 600px){
+     label { width: 100px;}
+     table {font-size: 0.9em; width: 100%}
+}
+
+@media screen and (min-width: 600px) {
+    #form{
+        display: flex;
+        align-items:center;
+        justify-content: space-between;
+    }
+}
